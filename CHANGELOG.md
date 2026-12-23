@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-23
+
+Initial release.
+
+- Numbers: `PhpNumber`, the `int|float` of PHP — an integer of 64 bits or a float, equal as `===` tells it, compared
+  to an integer as `==`, `<` and `>` tell it.
+- The arithmetic of PHP on them: `php_add`, `php_subtract`, `php_multiply`, `php_divide`, `php_intdiv`, `php_modulo`.
+- Casts: `PhpValue`, a scalar of PHP; `php_integer` (`(int) $value`), `php_floatval` (`(float) $value`).
+- Floats written: `php_float`, the string of a float (`(string) $float`), 14 significant digits.
+- Errors: `PhpError` — `ArithmeticError`, `DivisionByZeroError`, `TypeError` — with the messages of PHP.
+- Tested against what PHP 8.5 gives, from the measurements of `@blackcube/php-compat` in `tests/support`. No
+  dependency.
