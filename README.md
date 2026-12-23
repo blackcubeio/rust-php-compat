@@ -5,6 +5,10 @@ write the same database and the same files: the bounds of a tree, a number read 
 every side. This crate holds the code that makes it so, each function measured against PHP 8.5. No dependency. The
 Rust port of `@blackcube/php-compat`, for what the Rust crates call.
 
+Documentation: [docs/](https://github.com/blackcubeio/rust-php-compat/blob/main/docs/index.md) for developers,
+[llm-doc/](https://github.com/blackcubeio/rust-php-compat/blob/main/llm-doc/index.md) for LLMs — both shipped in
+the crate as well.
+
 ## Installation
 
 ```toml
