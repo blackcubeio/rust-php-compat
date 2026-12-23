@@ -1,0 +1,24 @@
+[package]
+name = "blackcube-php-compat"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.94"
+description = "What makes Rust give the values PHP gives: the arithmetic of PHP on its integers and its floats, its casts to an integer and to a float, each measured against PHP 8.5. Port of @blackcube/php-compat."
+authors = ["Philippe Gaultier <philippe@blackcube.io>"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/blackcubeio/blackcube-php-compat"
+repository = "https://github.com/blackcubeio/blackcube-php-compat"
+readme = "README.md"
+keywords = ["php", "compatibility", "arithmetic", "port"]
+categories = ["mathematics"]
+include = ["src/**", "tests/*.rs", "tests/support/**", "README.md", "CHANGELOG.md", "LICENSE.md"]
+
+[dependencies]
+
+[dev-dependencies]
+# The measurements hold floats written with all their digits: they are read exactly.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[lints.clippy]
+# Signature Blackcube : comparaison explicite (`x == false`), jamais `!x`.
+bool_comparison = "allow"
