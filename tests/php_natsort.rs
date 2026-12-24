@@ -1,6 +1,6 @@
 //! THE NATURAL ORDER — `php-natsort.json` holds what PHP 8.5 gave: 77 values, for every ordered pair of them whether
 //! `natsort()` puts the second before the first (5929 pairs, a row of `0` and `1` per value), and 11 lists with what
-//! `natsort()` makes of them. `@blackcube/php-compat` has no `natsort`: the measurement was taken for this crate.
+//! `natsort()` makes of them. The measurement `php-natsort.spec.ts` of `@blackcube/php-compat` replays.
 
 mod support;
 

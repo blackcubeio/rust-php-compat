@@ -20,8 +20,7 @@ cargo test
 ```
 
 No database, no service: every case replays what PHP 8.5 gave for the same value, from the measurements of
-`tests/support` — the ones of `@blackcube/php-compat`, copied as they are, and the one of `natsort()`, taken on
-PHP 8.5.11 for this crate.
+`tests/support` — the ones of `@blackcube/php-compat`, the same files.
 
 | Measurement | Replayed by | What PHP was asked |
 |---|---|---|

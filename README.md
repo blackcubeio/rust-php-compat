@@ -40,7 +40,7 @@ let segment = php_integer("12abc");                 // 12, as (int) '12abc' in P
 
 | Package | |
 |---|---|
-| [`@blackcube/php-compat`](https://www.npmjs.com/package/@blackcube/php-compat) ([GitHub](https://github.com/blackcubeio/nodejs-php-compat)) | the same functions for Node — `natsort` aside, which it does not hold — and the ones Rust does not call yet |
+| [`@blackcube/php-compat`](https://www.npmjs.com/package/@blackcube/php-compat) ([GitHub](https://github.com/blackcubeio/nodejs-php-compat)) | the same functions for Node, and the ones Rust does not call yet |
 
 ## Tests
 
@@ -49,7 +49,7 @@ cargo test
 ```
 
 Every case replays what PHP 8.5 gave for the same value, from the measurements of `tests/support` — the ones of
-`@blackcube/php-compat`, copied as they are, and the one of `natsort()`, taken for this crate. No database, no service.
+`@blackcube/php-compat`, the same files. No database, no service.
 
 ## License
 

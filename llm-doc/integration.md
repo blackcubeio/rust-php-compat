@@ -36,9 +36,8 @@ A crate that exposes these values re-exports the types its API shows (`blackcube
   - `php-arithmetic.json`: each operation on every pair of 39 values — 25 integers with the bounds of the 64 bits, 14 floats;
   - `php-number.json`: `[value, (string) (int) $value]` for 138 values, 133 scalars replayed, 5 lists and objects left out (a typed call does not take them);
   - `php-floatval.json`: `[value, (float) $value written with all its digits]` for 138 values, 133 scalars replayed;
-  - `php-floats.json`: `[value, (string) (float) value]`, `precision = 14`.
-- One measurement taken for this crate, on PHP 8.5.11 (`@blackcube/php-compat` has no `natsort`):
-  - `php-natsort.json`: `natsort()` on every ordered pair of 77 values (5929 pairs) and on 11 lists (`arrays.md`).
+  - `php-floats.json`: `[value, (string) (float) value]`, `precision = 14`;
+  - `php-natsort.json`, taken on PHP 8.5.11: `natsort()` on every ordered pair of 77 values (5929 pairs) and on 11 lists (`arrays.md`).
 - `serde_json` reads them with its feature `float_roundtrip` (`Cargo.toml:20`): the floats are written with all their digits and have to be read exactly.
 
 CI (`.gitlab-ci.yml`): `cargo fmt --check`, `cargo clippy --all-features --all-targets -- -D warnings`, `cargo test --all-features` on `rust:1.99-slim-bookworm`, no service.

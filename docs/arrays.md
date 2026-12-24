@@ -30,5 +30,5 @@ value; a slice has no key, the values are moved.
 
 It is the comparison of `strnatcmp()`: the order that tells upper case from lower case. `natcasesort()` is not ported.
 
-`@blackcube/php-compat` has no `natsort` yet: `php_natsort` is transcribed from `ext/standard/strnatcmp.c` of PHP and
-proven on a measurement taken on PHP 8.5 for this crate (`tests/support/php-natsort.json`).
+`php_natsort` is transcribed from `ext/standard/strnatcmp.c` of PHP and proven on a measurement taken on PHP 8.5.11
+(`tests/support/php-natsort.json`). `phpNatsort` of `@blackcube/php-compat` (1.1.0) replays the same measurement.
