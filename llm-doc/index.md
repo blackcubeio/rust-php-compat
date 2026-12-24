@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Crate | `blackcube-php-compat` 1.0.0, edition 2024, `rust-version` 1.94 (`Cargo.toml:2-5`) |
+| Crate | `blackcube-php-compat` 1.1.0, edition 2024, `rust-version` 1.94 (`Cargo.toml:2-5`) |
 | Exports | `src/lib.rs:22-26`: `PhpError`, `php_add`, `php_divide`, `php_intdiv`, `php_modulo`, `php_multiply`, `php_subtract`, `php_natsort`, `php_float`, `PhpNumber`, `PhpValue`, `php_floatval`, `php_integer` |
 | Types | `PhpNumber` `Integer(i64)` / `Float(f64)` (`src/php_number.rs:9-12`), `PhpValue<'a>` `Null` / `Boolean` / `Integer` / `Float` / `String(&'a str)` (`:68-74`), `PhpError` `Arithmetic` / `DivisionByZero` / `Type` (`src/error.rs:8-16`) |
 | Requires | nothing (`Cargo.toml:16`); `serde_json` with `float_roundtrip` for the tests (`:20`) |

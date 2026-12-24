@@ -1,6 +1,6 @@
 [package]
 name = "blackcube-php-compat"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2024"
 rust-version = "1.94"
 description = "What makes Rust give the values PHP gives: the arithmetic of PHP on its integers and its floats, its casts to an integer and to a float, its natural order, each measured against PHP 8.5. Port of @blackcube/php-compat."

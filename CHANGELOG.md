@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-24
+
 - Natural order: `php_natsort`, a list sorted as `natsort()` of PHP sorts it — transcribed from `strnatcmp.c` of PHP,
   tested against a measurement taken on PHP 8.5.11 (`tests/support/php-natsort.json`): `@blackcube/php-compat` does
   not hold it.

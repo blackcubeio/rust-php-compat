@@ -4,7 +4,7 @@
 
 ```toml
 [dependencies]
-blackcube-php-compat = "1.0"
+blackcube-php-compat = "1.1"
 ```
 
 No dependency, no feature. Edition 2024, Rust 1.94.
