@@ -19,6 +19,7 @@ Rust port of `@blackcube/php-compat`, for what the Rust crates call. No dependen
   (int) $value                     →  php_integer
   (float) $value, floatval()       →  php_floatval
   (string) $float                  →  php_float            14 significant digits
+  natsort($values)                 →  php_natsort          part10 after part9
   ArithmeticError, DivisionByZeroError, TypeError   →  PhpError, with the messages of PHP
 ```
 
@@ -28,6 +29,7 @@ Rust port of `@blackcube/php-compat`, for what the Rust crates call. No dependen
 |---|---|
 | [installation.md](installation.md) | Install, the tests and their measurements |
 | [numbers.md](numbers.md) | `PhpNumber`, the arithmetic, the casts, a float written, the errors |
+| [arrays.md](arrays.md) | `php_natsort`, the natural order |
 
 ## When to use what
 
@@ -38,6 +40,7 @@ Rust port of `@blackcube/php-compat`, for what the Rust crates call. No dependen
 | Read a string, a float, a boolean as `(int)` reads it | `php_integer` |
 | Read a string as `(float)` reads it | `php_floatval` |
 | Write a float as PHP writes it in a query or a file name | `php_float` |
+| Put names in the order `natsort()` puts them in | `php_natsort` |
 | Raise what PHP would raise | `PhpError` |
 
 ## Conventions
@@ -47,4 +50,5 @@ Rust port of `@blackcube/php-compat`, for what the Rust crates call. No dependen
   manual.
 - **An error is the one of PHP**, with its name (`name()`) and its message (`message()`).
 - **Only what a Rust crate calls is here.** `@blackcube/php-compat` holds more (strings, JSON, comparisons, locale):
-  a function is ported when a crate needs it.
+  a function is ported when a crate needs it. `php_natsort` is the one it does not hold yet: transcribed from PHP
+  itself, with its own measurement ([arrays.md](arrays.md)).
