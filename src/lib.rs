@@ -7,8 +7,7 @@
 //!     them;
 //!   - the casts of a scalar ([`PhpValue`]) to an integer ([`php_integer`]) and to a float ([`php_floatval`]);
 //!   - a float written as PHP writes it ([`php_float`]), 14 significant digits;
-//!   - the natural order of PHP ([`php_natsort`]), `part10` after `part9` — the one function `@blackcube/php-compat`
-//!     does not hold, transcribed from PHP itself;
+//!   - the natural order of PHP ([`php_natsort`]), `part10` after `part9`;
 //!   - the errors of PHP ([`PhpError`]), under its names and with its messages.
 //!
 //! No dependency.

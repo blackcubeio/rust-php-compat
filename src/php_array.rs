@@ -1,5 +1,5 @@
 //! The natural order of PHP — `natsort()` and the `strnatcmp()` it compares with, transcribed from
-//! `ext/standard/strnatcmp.c` of PHP: `@blackcube/php-compat` does not hold them. Byte by byte, as PHP compares: a run
+//! `ext/standard/strnatcmp.c` of PHP (`php-array.ts` of `@blackcube/php-compat`). Byte by byte, as PHP compares: a run
 //! of digits is compared as a number (the longest wins, then the greatest), as a fraction when one of the two starts
 //! with a zero (the first different digit wins); the whitespace before a character is skipped, the zeros a string
 //! starts with too.

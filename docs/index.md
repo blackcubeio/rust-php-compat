@@ -50,5 +50,4 @@ Rust port of `@blackcube/php-compat`, for what the Rust crates call. No dependen
   manual.
 - **An error is the one of PHP**, with its name (`name()`) and its message (`message()`).
 - **Only what a Rust crate calls is here.** `@blackcube/php-compat` holds more (strings, JSON, comparisons, locale):
-  a function is ported when a crate needs it. `php_natsort` is the one it does not hold yet: transcribed from PHP
-  itself, with its own measurement ([arrays.md](arrays.md)).
+  a function is ported when a crate needs it.

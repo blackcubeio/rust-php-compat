@@ -1,6 +1,6 @@
 # blackcube-php-compat — Arrays
 
-File: `src/php_array.rs` — transcribed from `ext/standard/strnatcmp.c` of PHP. `@blackcube/php-compat` has no `natsort`: no TypeScript file, no `.spec.ts`; the measurement was taken for this crate.
+File: `src/php_array.rs` (`phpNatsort` in `php-array.ts` of `@blackcube/php-compat`, since its 1.1.0) — both transcribed from `ext/standard/strnatcmp.c` of PHP, both proven on the same measurement (`php-natsort.spec.ts` on the Node side).
 
 ## `php_natsort` (`src/php_array.rs:13-15`)
 
