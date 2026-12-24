@@ -9,7 +9,7 @@
 
 ```toml
 [dependencies]
-blackcube-php-compat = "1.0"
+blackcube-php-compat = "1.1"
 ```
 
 The crate ships `src/`, `tests/*.rs`, `tests/support/`, `docs/`, `llm-doc/`, `README.md`, `CHANGELOG.md`, `LICENSE.md` (`Cargo.toml:14`).

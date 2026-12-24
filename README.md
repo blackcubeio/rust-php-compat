@@ -13,7 +13,7 @@ the crate as well.
 
 ```toml
 [dependencies]
-blackcube-php-compat = "1.0"
+blackcube-php-compat = "1.1"
 ```
 
 ## Usage
