@@ -33,13 +33,14 @@ let segment = php_integer("12abc");                 // 12, as (int) '12abc' in P
 | Arithmetic | `php_add`, `php_subtract`, `php_multiply`, `php_divide`, `php_intdiv`, `php_modulo`: an integer while the result holds in 64 bits, a float past them |
 | Casts | `PhpValue`, a scalar of PHP; `php_integer` (`(int) $value`), `php_floatval` (`(float) $value`) |
 | Floats written | `php_float`, the string of a float (`(string) $float`): 14 significant digits, as PHP writes it in a query |
+| Natural order | `php_natsort`: a list sorted as `natsort()` sorts it, `part10` after `part9` |
 | Errors | `PhpError`: `ArithmeticError`, `DivisionByZeroError`, `TypeError`, with the messages of PHP |
 
 ## Related packages
 
 | Package | |
 |---|---|
-| [`@blackcube/php-compat`](https://www.npmjs.com/package/@blackcube/php-compat) ([GitHub](https://github.com/blackcubeio/nodejs-php-compat)) | the same functions for Node, and the ones Rust does not call yet |
+| [`@blackcube/php-compat`](https://www.npmjs.com/package/@blackcube/php-compat) ([GitHub](https://github.com/blackcubeio/nodejs-php-compat)) | the same functions for Node — `natsort` aside, which it does not hold — and the ones Rust does not call yet |
 
 ## Tests
 
@@ -48,7 +49,7 @@ cargo test
 ```
 
 Every case replays what PHP 8.5 gave for the same value, from the measurements of `tests/support` — the ones of
-`@blackcube/php-compat`, copied as they are. No database, no service.
+`@blackcube/php-compat`, copied as they are, and the one of `natsort()`, taken for this crate. No database, no service.
 
 ## License
 
